@@ -23,7 +23,7 @@
 | [🟡 **PAC-MAN**](pacman/description.md) | 🎮 Game | Pac-Man style arcade game with four ghosts, power pellets, fruit and endless levels |
 | [🐤 **Flappy Bird**](flappybird/description.md) | 🎮 Game | Flappy Bird clone with animated bird, scrolling scenery, medals and rising difficulty |
 | [🌾 **Golden Realm**](goldenrealm/description.md) | 🎮 Game | Cozy farming speedrun through golden fields and green valleys, with wind, smoke and butterflies |
-| [🧱 **Tetris**](tetris/description.md) | 🎮 Game | Classic Tetris with ghost piece, next preview, wall kicks and levels |
+| [🧱 **Tetris**](tetris/description.md) | 🎮 Game | Guideline Tetris with real-time timing, SRS rotation, hold, a 5-piece queue, T-spins and a pause screen |
 | [🟥 **Rubix**](rubix/description.md) | 🛠️ Tool | 3D Rubik's cube solver for 2×2 and 3×3 with animated turns, plus a speedcubing timer with averages |
 | [⚡ **Circuit Solver**](circuitsolver/description.md) | 🛠️ Tool | Build DC circuits and get every current, voltage and power as exact fractions, with animated current flow |
 | [🎬 **Video Player**](video/description.md) | 🛠️ Tool | Plays short, blocky colour clips made from a GIF with the included PC converter |
